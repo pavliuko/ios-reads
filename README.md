@@ -1,6 +1,6 @@
 # ios-reads
 
-A curated catalog of great iOS, macOS, and Swift technical posts.
+A curated catalog of niche iOS, macOS, and Swift technical posts. The good stuff, hard to find.
 
 ## Performance
 
